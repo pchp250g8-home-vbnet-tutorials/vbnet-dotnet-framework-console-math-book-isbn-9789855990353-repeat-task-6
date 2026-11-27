@@ -1,4 +1,7 @@
 <Solution>
-  <Project Path="Repeat-Task-6-en/Repeat-Task-6-en.vbproj" />
-  <Project Path="Repeat-Task-6-ru/Repeat-Task-6-ru.vbproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="Repeat-Task-6.txt" />
+  </Folder>
+  <Project Path="Repeat-Task-6-en/Repeat-Task-6-en.vbproj" Id="a62fe97e-2a51-4dd5-9b7a-87ccc3ed8258" />
+  <Project Path="Repeat-Task-6-ru/Repeat-Task-6-ru.vbproj" Id="1edea38a-6e68-4c5a-b6c9-49c0773483e2" />
 </Solution>
